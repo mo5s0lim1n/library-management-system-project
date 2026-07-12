@@ -1,0 +1,10 @@
+## Ignore Visual Studio Temporary Files and Cache
+.vs/
+[Db]b/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore Build Outputs
+bin/
+obj/
